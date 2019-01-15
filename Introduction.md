@@ -6,14 +6,14 @@ Le rôle des cartes Satellite est de fournir des fonctions utilisées en grand n
 - La manœuvre des aiguilles et de la signalisation mécanique;
 - Les feux de signalisation.
 
-Autant de Satellite que nécessaires sont implantés pour piloter les fonction nécessaires sur le réseau. La communication entre le calculateur qui héberge le logiciel de pilotage est assurée par un bus CAN.
+Autant de Satellite que nécessaires sont implantés pour piloter les fonction nécessaires sur le réseau. La communication avec le calculateur qui héberge le logiciel de pilotage est assurée par un bus CAN.
 
 La carte satellite V2 est une évolution de la carte Satellite V1. Les objectif sont :
 
 - de diminuer la spécialisation ;
 - d'augmenter la souplesse pour que la carte puisse s'adapter à un plus grand nombre de situations ;
 - d'augmenter la modularité matérielle;
-- de répondre à manque de la V1, à savoir l'absence d'entrées pour les contacts de fin de course des aiguilles.
+- de répondre à un manque de la V1, à savoir l'absence d'entrées pour les contacts de fin de course des aiguilles.
 
 ## Diminution de la spécialisation
 
