@@ -22,8 +22,12 @@ Cette version agrandie a la particularité de dépasser d'un peu plus de 12mm de
 
 ## Carte fille double
 
+Une carte fille double occupe 2 emplacement. Sa largeur correspond à la largeur de la carte Satellite V2. Les deux zones matérialisées en vert foncé sur le schéma ci-dessous correspondent à l'emplacement du second connecteur femelle si il est soudé. Dans ces zones, la hauteur est seulement de 2,5mm et il faut en tenir compte pour l'implantation des composants.
+
 ![](pics/carteDouble.png)
 
 ## Carte fille double grande taille
+
+La version agrandie dispose d'un peu plus de 12mm de part et d'autre de la carte Satellite V2. Les deux zones matérialisées en vert foncé sur le schéma ci-dessous correspondent à l'emplacement du second connecteur femelle si il est soudé. Dans ces zones, la hauteur est seulement de 2,5mm et il faut en tenir compte pour l'implantation des composants.
 
 ![](pics/carteDoubleKS.png)
