@@ -1,6 +1,6 @@
 # Les cartes d'extension
 
-La carte Satellite V2 possèdent 4 connecteurs d'extension et permet donc de recevoir jusqu'à 4 cartes d'extension additionnelles pour ajouter des fonctions. Ces cartes peuvent par exemple être :
+La carte Satellite V2 possèdent 4 connecteurs d'extension et permet donc de recevoir jusqu'à 4 cartes d'extension additionnelles pour ajouter des fonctions. Ces cartes peuvent par exemple être&nbsp;:
 
 - un ou plusieurs détecteurs par consommation de courant ;
 - un ou plusieurs détecteurs de position ;
