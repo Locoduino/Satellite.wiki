@@ -21,7 +21,7 @@ Broche | Communication    | Servo | fin de course | détection | carte d'extensi
 RX0    |     série        |       |               |           |                   | L1
 TX1    |     série        |       |               |           |                   | L0
 D2     | Interruption CAN |       |               |           |                   |
-D3     |                  |   S0  |               |           |                   | L9
+D3     |                  |   S0  |               |           |                   | L7
 D4     | Chip select CAN  |       |               |           |                   |
 D5     |                  |   S1  |               |     B2    |         E2        | L10
 D6     |                  |   S2  |               |     B3    |         E3        | L6
@@ -37,7 +37,7 @@ A1     |                  |       |               |     B7    |         E3      
 A2     |                  |       |      F5       |           |                   | L2
 A3     |                  |       |      F4       |           |                   | L4
 A4     | I2C SDA          |       |      F3       |           |                   | L8
-A5     | I2C SCL          |       |      F2       |           |                   | L7
+A5     | I2C SCL          |       |      F2       |           |                   | L9
 A6     |                  |       |      F1       |           |                   |
 A7     |                  |       |      F0       |           |                   |  
 
