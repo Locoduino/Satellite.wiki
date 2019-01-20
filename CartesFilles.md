@@ -29,3 +29,5 @@ EXT0        | D9    | IO0
 EXT1        | D10   | IO1
 EXT2        | A0    | D5
 EXT3        | A1    | D6
+
+Si la carte d'extension nécessite une alimentation 3,3V, il est nécessaire d'implanter un régulateur ainsi que les composants auxiliaires nécessaires. On prendra de préférence 5V comme entrée d'un régulateur LDO (Low Drop-Out) et on tiendra compte du fait que le 5V est limité à 1A et alimente également les servomoteurs et les LED si ces dernières sont à anodes communes.
