@@ -18,7 +18,7 @@ Les connecteurs sont numérotés de EXT0 à EXT3 de la gauche vers la droite en 
 - **5V** est fournit par un régulateur 7805 1A sur la carte Satellite.
 - **RESET** est le reset de l'Arduino Nano
 - **SDA** et **SCL** sont les deux signaux du bus I2C
-- ***ES1*** et ***ES0*** sont des signaux logiques de l'Arduino Nano. les broches de l'Arduino dépendent de l'emplacement de la carte d'extensiuon et sont donnés dans la table ci-dessous
+- ***ES1*** et ***ES0*** sont des signaux logiques de l'Arduino Nano. les broches de l'Arduino dépendent de l'emplacement de la carte d'extension et sont données dans la table ci-dessous
 - **SCK** est l'horloge du bus SPI
 - **MOSI** est la donnée SPI sortant du Nano et entrant dans la carte d'extension
 - **MISO** est la donnée SPI sortant de la carte d'extension et entrant dans le Nano
