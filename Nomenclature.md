@@ -22,4 +22,4 @@ XXXXX est un nom sur 5 caractères désignant la fonction de la carte. Par exemp
 
 *n* est le nombre de voies offertes par la carte d'extension.
 
-Par exemple, DETCU-B1-I4 désigne un détecteur d'occupation par consommation de grande taille qui occupe un emplacement et offrant 4 voies (donc 4 détecteurs) via l'interface I2C.
+Par exemple, **DETCU-B1-I4** désigne un détecteur d'occupation par consommation de grande taille qui occupe un emplacement et offrant 4 voies (donc 4 détecteurs) via l'interface I2C.
