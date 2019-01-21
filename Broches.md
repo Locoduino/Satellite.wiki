@@ -23,17 +23,17 @@ TX1    |     série        |       |               |           |                
 D2     | Interruption CAN |       |               |           |                   |
 D3     |                  |   S0  |               |           |                   | L9
 D4     | Chip select CAN  |       |               |           |                   |
-D5     |                  |   S1  |               |     B2    |         E2        | L10
-D6     |                  |   S2  |               |     B3    |         E3        | L6
+D5     |                  |   S1  |               |     B2    |         EXT2      | L10
+D6     |                  |   S2  |               |     B3    |         EXT3      | L6
 D7     |                  |   S3  |               |           |                   | L5
 D8     |                  |   S4  |               |           |                   | L3
-D9     |                  |       |               |     B4    |         E0        | L14
-D10    |                  |       |               |     B5    |         E1        | L13
+D9     |                  |       |               |     B4    |         EXT0      | L14
+D10    |                  |       |               |     B5    |         EXT1      | L13
 D11    | SPI MOSI         |       |               |           |                   |
 D12    | SPI MISO         |       |               |           |                   |
 D13    | SPI SCK          |       |               |           |                   |
-A0     |                  |   S5  |               |     B6    |         E2        | L12
-A1     |                  |       |               |     B7    |         E3        | L11
+A0     |                  |   S5  |               |     B6    |         EXT2      | L12
+A1     |                  |       |               |     B7    |         EXT3      | L11
 A2     |                  |       |      F5       |           |                   | L2
 A3     |                  |       |      F4       |           |                   | L4
 A4     | I2C SDA          |       |      F3       |           |                   | L8
@@ -45,6 +45,6 @@ Les fonctions possibles sur les deux broches numériques du MCP2517FD sont donn�
 
 Broche | détection | carte d'extension 
 -------|-----------|------------------
-IO0    |   B0      |   E0
-IO1    |   B1      |   E1
+IO0    |   B0      |   EXT0
+IO1    |   B1      |   EXT1
 
