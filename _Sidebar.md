@@ -4,6 +4,8 @@
 - [Dimensions](https://github.com/Locoduino/Satellite/wiki/Dimensions)
 - [Cartes d'extension](https://github.com/Locoduino/Satellite/wiki/CartesFilles)
     - [Dimensions](https://github.com/Locoduino/Satellite/wiki/Mecanique)
+    - [Nomenclature](https://github.com/Locoduino/Satellite/wiki/Nomenclature)
+    - [Détecteur DCI4U](http://github.com/Locoduino/Satellite/wiki/DCI4U)
 
 ***
 
