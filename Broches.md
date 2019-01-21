@@ -1,6 +1,6 @@
 # Affectation des broches
 
-L'Arduino utilisé est un Arduino Nano. Ce type d'Arduino a l'intérêt d'avoir un brochage fixe, contrairement au Pro Mini qui existe en plusieurs variantes, ce qui le rend moins adapté pour l'implanter sur une carte. Il se trouve sur eBay à prix très bas. Il a de plus l'avantage d'embarquer un convertisseur USB-série qui permet de télécharger le programme et d'utiliser la liaison série sans matériel additionnel.
+L'Arduino utilisé est un Arduino Nano. Ce type d'Arduino a l'intérêt d'avoir un brochage fixe, contrairement au Pro Mini qui existe en plusieurs variantes, ce qui le rend moins adapté pour l'implanter sur une carte. Il se trouve à prix très bas, environ 2€50. Il a de plus l'avantage d'embarquer un convertisseur USB-série qui permet de télécharger le programme et d'utiliser la liaison série sans matériel additionnel.
 
 ![Arduino Nano](https://it.emcelettronica.com/wp-content/uploads/2015/02/ArduinoNanoFront.jpg)
 
