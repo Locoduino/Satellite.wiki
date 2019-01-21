@@ -5,7 +5,7 @@
 - [Cartes d'extension](https://github.com/Locoduino/Satellite/wiki/CartesFilles)
     - [Dimensions](https://github.com/Locoduino/Satellite/wiki/Mecanique)
     - [Nomenclature](https://github.com/Locoduino/Satellite/wiki/Nomenclature)
-    - [DETCU-B1-I4](http://github.com/Locoduino/Satellite/wiki/DETCU-B1-I4)
+    - [DETCU-B1-I4](http://github.com/Locoduino/Satellite/wiki/DETCUB1I4)
 
 ***
 
