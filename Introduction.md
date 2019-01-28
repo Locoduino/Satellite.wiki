@@ -1,14 +1,14 @@
 # Introduction
 
-Le rôle des cartes Satellite est de fournir des fonctions utilisées en grand nombre sur les réseau miniatures:
+Le rôle des cartes Satellite est de fournir des fonctions utilisées en grand nombre sur les réseaux miniatures:
 
 - La détection des trains;
 - La manœuvre des aiguilles et de la signalisation mécanique;
 - Les feux de signalisation.
 
-Autant de Satellite que nécessaires sont implantés pour piloter les fonction nécessaires sur le réseau. La communication avec le calculateur qui héberge le logiciel de pilotage est assurée par un bus CAN.
+Autant de Satellite que nécessaires sont implantés pour piloter les fonctions nécessaires sur le réseau. La communication avec le calculateur qui héberge le logiciel de pilotage est assurée par un bus CAN.
 
-La carte satellite V2 est une évolution de la carte Satellite V1. Les objectif sont :
+La carte satellite V2 est une évolution de la carte Satellite V1. Les objectifs sont :
 
 - de diminuer la spécialisation ;
 - d'augmenter la souplesse pour que la carte puisse s'adapter à un plus grand nombre de situations ;
@@ -21,7 +21,7 @@ Aucune électronique spécifique à un type de détection n'est implanté sur la
 
 ## Augmentation de la souplesse
 
-La carte Satellite V1 associait une broche de l'Arduino à une fonction de manière exclusive. ce n'est pas le cas de la Satellite V2 ou une broche est partagée entre plusieurs fonctions. Bien évidemment quand un Satellite V2 est configuré une des fonction et une seule est choisie.
+La carte Satellite V1 associait une broche de l'Arduino à une fonction de manière exclusive. ce n'est pas le cas de la Satellite V2 ou une broche est partagée entre plusieurs fonctions. Bien évidemment quand un Satellite V2 est configuré une des fonctions et une seule est choisie.
 
 ## Augmentation de la modularité matérielle
 
