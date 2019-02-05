@@ -2,6 +2,7 @@
 - [Introduction](https://github.com/Locoduino/Satellite/wiki/Introduction)
 - [Affectation des broches](https://github.com/Locoduino/Satellite/wiki/Broches)
 - [Dimensions](https://github.com/Locoduino/Satellite/wiki/Dimensions)
+- [Connecteurs](https://github.com/Locoduino/Satellite/wiki/Connecteurs)
 - [Cartes d'extension](https://github.com/Locoduino/Satellite/wiki/CartesFilles)
     - [Dimensions](https://github.com/Locoduino/Satellite/wiki/Mecanique)
     - [Nomenclature](https://github.com/Locoduino/Satellite/wiki/Nomenclature)
