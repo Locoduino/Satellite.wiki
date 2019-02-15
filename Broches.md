@@ -8,8 +8,8 @@ De plus, le contrôleur CAN MCP2517FD comporte 2 broches numériques supplément
 
 Les fonctions sont numérotées à partir de 0. Nous avons donc :
 
-- 6 servos de S0 à S5
-- 6 fins de course de F0 à F5
+- 6 servos de S0 à S5 avec fins de course de F0 à F5
+- 3 servos sans fins de course de S6 à S8
 - 15 LEDs de L0 à L14
 - 8 détection de B0 à B7
 - 4 cartes d'extension de E0 à E3
@@ -47,4 +47,3 @@ Broche | détection | carte d'extension
 -------|-----------|------------------
 IO0    |   B0      |   EXT0
 IO1    |   B1      |   EXT1
-
