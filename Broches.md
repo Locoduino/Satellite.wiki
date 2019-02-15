@@ -47,3 +47,5 @@ Broche | détection | carte d'extension
 -------|-----------|------------------
 IO0    |   B0      |   EXT0
 IO1    |   B1      |   EXT1
+
+Attention, ces deux signaux numériques ne peuvent servir au chip select SPI des cartes d'extension EXT0 et EXT1.
