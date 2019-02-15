@@ -27,13 +27,13 @@ D5     |                  |   S1  |               |     B2    |         EXT2    
 D6     |                  |   S2  |               |     B3    |         EXT3      | L6
 D7     |                  |   S3  |               |           |                   | L5
 D8     |                  |   S4  |               |           |                   | L3
-D9     |                  |       |               |     B4    |         EXT0      | L14
-D10    |                  |       |               |     B5    |         EXT1      | L13
+D9     |                  |   S6  |               |     B4    |         EXT0      | L14
+D10    |                  |   S7  |               |     B5    |         EXT1      | L13
 D11    | SPI MOSI         |       |               |           |                   |
 D12    | SPI MISO         |       |               |           |                   |
 D13    | SPI SCK          |       |               |           |                   |
 A0     |                  |   S5  |               |     B6    |         EXT2      | L12
-A1     |                  |       |               |     B7    |         EXT3      | L11
+A1     |                  |   S8  |               |     B7    |         EXT3      | L11
 A2     |                  |       |      F5       |           |                   | L2
 A3     |                  |       |      F4       |           |                   | L4
 A4     | I2C SDA          |       |      F3       |           |                   | L8
