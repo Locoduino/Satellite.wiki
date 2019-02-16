@@ -1,6 +1,6 @@
 # Les cartes d'extension
 
-La carte Satellite V2 possèdent 4 connecteurs d'extension et permet donc de recevoir jusqu'à 4 cartes d'extension additionnelles pour ajouter des fonctions. Ces cartes peuvent par exemple être&nbsp;:
+La carte Satellite V2 possèdent 4 connecteurs d'extension et permet donc de recevoir jusqu'à 4 cartes d'extension afin d'ajouter des fonctions. Ces cartes peuvent par exemple être&nbsp;:
 
 - un ou plusieurs détecteurs par consommation de courant ;
 - un ou plusieurs détecteurs de position ;
@@ -9,7 +9,7 @@ La carte Satellite V2 possèdent 4 connecteurs d'extension et permet donc de rec
 
 Ces cartes d'extension sont de dimension réduites, environ 50 x 25 mm mais il est possible de concevoir des cartes d'extension occupant 2, 3 ou les 4 emplacements, la seconde dimension étant alors d'environ 50, 75 ou 100mm.
 
-Les connecteurs sont numérotés de EXT0 à EXT3 de la gauche vers la droite en regardant la carte Satellite V2 par le dessus. Chaque connecteur possède 13 broches en deux groupes&nbsp;: un groupe de 9 situé en bas de la carte et un groupe de 4 situé en haut de la carte. La figure ci-dessous donne le brochage des cartes d'extension.
+Les connecteurs sont numérotés de E0 à E3 de la gauche vers la droite en regardant la carte Satellite V2 par le dessus. Chaque connecteur possède 13 broches en deux groupes&nbsp;: un groupe de 9 situé en bas de la carte et un groupe de 4 situé en haut de la carte. La figure ci-dessous donne le brochage des cartes d'extension.
 
 ![](pics/brochage.png)
 
@@ -25,14 +25,14 @@ Les connecteurs sont numérotés de EXT0 à EXT3 de la gauche vers la droite en 
 - **A1** est le poids fort du numéro de slot dans lequel la carte fille est enfichée&nbsp;;
 - **A0** est le poids faible du numéro de slot dans lequel la carte fille est enfichée&nbsp;;
 - **SDA** et **SCL** sont les deux signaux du bus I2C
-- ***ES1*** et ***ES0*** sont des signaux logiques de l'Arduino Nano. Les broches de l'Arduino dépendent de l'emplacement de la carte d'extension et sont données dans la table ci-dessous
+- ***ES1*** et ***ES0*** sont des signaux logiques de l'Arduino Nano ou du contrôleur CAN qui dispose de deux broches de GPIO. Les broches de l'Arduino dépendent de l'emplacement de la carte d'extension et sont données dans la table ci-dessous
 
 Emplacement | *ES1* | *ES0* 
 ------------|-------|-------
-EXT0        | D9    | IO0
-EXT1        | D10   | IO1
-EXT2        | A0    | D5
-EXT3        | A1    | D6
+E0          | D9    | IO0
+E1          | D10   | IO1
+E2          | A0    | D5
+E3          | A1    | D6
 
 - **SCK** est l'horloge du bus SPI
 - **MOSI** est la donnée SPI sortant du Nano et entrant dans la carte d'extension

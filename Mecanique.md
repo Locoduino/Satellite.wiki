@@ -12,22 +12,9 @@ La longueur d'une carte d'extension simple est égale à un peu moins de 100mm. 
 
 ![](pics/carteSimple3D.png)
 
-## Carte d'extension simple grande taille
-
-Cette version agrandie a la particularité de dépasser d'un peu plus de 12mm de part et d'autre de la carte Satellite V2. Cet espace permet de placer des connecteurs plus encombrants. Sa largeur reste égale à celle de la carte d'extension simple.
-
-![](pics/carteSimpleKS.png)
-
-![](pics/carteSimpleKS3D.png)
-
 ## Carte d'extension double
 
-Une carte d'extension double occupe 2 emplacement. Sa largeur correspond à la largeur de la carte Satellite V2. Les deux zones matérialisées en vert foncé sur le schéma ci-dessous correspondent à l'emplacement du second connecteur femelle si il est soudé. Dans ces zones, la hauteur est seulement de 2,5mm et il faut en tenir compte pour l'implantation des composants.
+Une carte d'extension double occupe 2 emplacement. Les deux zones matérialisées en vert foncé sur le schéma ci-dessous correspondent à l'emplacement du second connecteur femelle si il est soudé. Dans ces zones, la hauteur est seulement de 2,5mm et il faut en tenir compte pour l'implantation des composants.
 
 ![](pics/carteDouble.png)
 
-## Carte d'extension double grande taille
-
-La version agrandie dispose d'un peu plus de 12mm de part et d'autre de la carte Satellite V2. Les deux zones matérialisées en vert foncé sur le schéma ci-dessous correspondent à l'emplacement du second connecteur femelle si il est soudé. Dans ces zones, la hauteur est seulement de 2,5mm et il faut en tenir compte pour l'implantation des composants.
-
-![](pics/carteDoubleKS.png)
