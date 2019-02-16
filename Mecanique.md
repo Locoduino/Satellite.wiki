@@ -1,12 +1,12 @@
 # Dessins techniques
 
-Les cartes d'extension sont enfichées par le dessous de la carte Satellite V2 via 2 connecteurs, l'un de 4 broches situé en haut et l'autre de 7 broches situé en bas. Deux trous pour des vis M2 permettent de les fixer solidement. La distance entre une carte d'extension et une carte Satellite V2 est de 11mm et doit être comblée par une entretoise M2 de 11mm de long.
+Les cartes d'extension sont enfichées par le dessous de la carte Satellite V2 via 2 connecteurs, l'un de 4 broches situé en haut et l'autre de 9 broches situé en bas. Deux trous pour des vis M3 permettent de les fixer solidement. La distance entre une carte d'extension et une carte Satellite V2 est de 11mm et doit être comblée par une entretoise M3 en polyamide de 11mm de long.
 
 Les cartes d'extension doivent respecter les dimensions données ci-dessous. Les dimensions entres parenthèses sont en mils (millièmes de pouce), unité couramment employer pour le dessin des circuits imprimés.
 
 ## Carte d'extension simple
 
-Cette version convient pour des petits montages ne demandant qu'une connectique réduite vers l'extérieur. Sa longueur est égale à la largeur de la carte Satellite V2. Sa largeur est de un peu moins de ¼ de la longueur de la carte Satellite V2.
+La longueur d'une carte d'extension simple est égale à un peu moins de 100mm. Sa largeur est de un peu moins de ¼ de la longueur de la carte Satellite V2. Les zones de 25mmx25mm de part et d'autre permettent d'implanter des connecteurs.
 
 ![](pics/carteSimple.png)
 
