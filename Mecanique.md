@@ -10,8 +10,6 @@ La longueur d'une carte d'extension simple est égale à un peu moins de 100mm. 
 
 ![](pics/carteSimple.png)
 
-![](pics/carteSimple3D.png)
-
 ## Carte d'extension double
 
 Une carte d'extension double occupe 2 emplacement. Les deux zones matérialisées en vert foncé sur le schéma ci-dessous correspondent à l'emplacement du second connecteur femelle si il est soudé. Dans ces zones, la hauteur est seulement de 2,5mm et il faut en tenir compte pour l'implantation des composants.
