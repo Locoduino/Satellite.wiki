@@ -2,7 +2,7 @@
 
 La carte Satellite V2 possède 6 connecteurs 5 broches pour des servomoteurs, identifiés par les marques S0 à S5, 8 connecteurs pour des détecteurs, identifiés par les marques D0 à D7 et 5 connecteurs pour les feux de signalisation.
 
-## Les connecteurs servomoteurs
+## Les connecteurs servomoteurs avec fins de course
 
 En partant de la marque, les broches sont les suivantes&nbsp;:
 
