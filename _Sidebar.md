@@ -7,7 +7,7 @@
     - [Dimensions](https://github.com/Locoduino/Satellite/wiki/Mecanique)
     - [Nomenclature](https://github.com/Locoduino/Satellite/wiki/Nomenclature)
     - [DETCU-B1-I4](http://github.com/Locoduino/Satellite/wiki/DETCUB1I4)
-
+- [Archivage de la configuration en EEPROM](http://github.com/Locoduino/Satellite/wiki/Archivage)
 ***
 
 - [Contents](https://github.com/Locoduino/Satellite/wiki/Contents)
