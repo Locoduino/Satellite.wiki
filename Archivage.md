@@ -1,0 +1,1 @@
+La carte Satellite V2 comporte des dispositifs pilotables de manière native : LED, servomoteurs, entrées tout ou rien.
